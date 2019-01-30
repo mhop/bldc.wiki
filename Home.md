@@ -14,10 +14,11 @@ Connect
 
 Use
 * Motor will not start when the wheel is not moving.
-* not pedaling: only power up to 6km/h
-* pedaling: cadence 0-40:20% 40-85:linear-20%-50% 85+:50% Power
+* not pedaling: only power up to 4km/h
+* pedaling: 40%
 * throttle control can boost the power up to 100%
-* pedaling backwards: brake 99% power.
+* pedaling backwards: brake 100% power.
+* when not peddling and speed over 4km/h throttle control is used for braking
 
 Configuration only in source-code (app_adc.c) in the moment
 
