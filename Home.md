@@ -1,4 +1,4 @@
-Branch 'pas': VESC-Pedelec
+Branch 'pas': **VESC-Pedelec**
 
 Hardware
 * VESC 4.10
@@ -15,13 +15,12 @@ Connect
 Use
 * Motor will not start when the wheel is not moving.
 * not pedaling: only power up to 6km/h
-* on pedaling: 40% power
-* throttle control can boost the power up to 100%
-* pedaling backwards: brake 100% power.
-* when not peddling and speed over 6km/h throttle control is used for braking
+* not pedaling and faster than 6km/h: throttl-control used for braking.
+* on pedaling: power proportional to cadence (torque-simulation)
+* throttle-control can boost the power up to 100%
+throttle-mode (brake/boost) is blocked until throttle-control returned to zero after changing pedaling-state
 
 Configuration only in source-code (app_adc.c) in the moment
 
 for VESC see: https://vesc-project.com
 
- 
