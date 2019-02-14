@@ -3,7 +3,7 @@ Branch 'pas': **VESC-Pedelec**
 Hardware
 * VESC 4.10
 * 8 Magnet digital PAS-Sensor
-* analog throttle control
+* analog throttle-control
 * Crystalyte G-25 Hub-Motor
 * 48V 500Wh Battery
 
@@ -15,7 +15,7 @@ Connect
 Use
 * Motor will not start when the wheel is not moving.
 * not pedaling: only power up to 6km/h
-* not pedaling and faster than 6km/h: throttl-control used for braking.
+* not pedaling and faster than 6km/h: throttle-control used for braking (down to 0.5km/h).
 * on pedaling: power proportional to cadence (torque-simulation)
 * throttle-control can boost the power up to 100%
 throttle-mode (brake/boost) is blocked until throttle-control returned to zero after changing pedaling-state
@@ -23,4 +23,3 @@ throttle-mode (brake/boost) is blocked until throttle-control returned to zero a
 Configuration only in source-code (app_adc.c) in the moment
 
 for VESC see: https://vesc-project.com
-
